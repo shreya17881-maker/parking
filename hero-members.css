@@ -1,0 +1,4 @@
+.hero-members{max-width:610px;margin:27px 0 4px;padding:14px 17px;border-left:3px solid var(--teal);background:rgba(255,255,255,.45);display:grid;gap:3px}
+.hero-members strong{font:800 10px 'DM Mono',monospace;letter-spacing:.1em;color:var(--teal);margin-bottom:3px}
+.hero-members span{font-size:10px;line-height:1.45;font-weight:700;letter-spacing:.01em}
+@media(max-width:720px){.hero-members{padding:12px 13px}.hero-members span{font-size:9px}}

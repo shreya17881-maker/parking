@@ -1,0 +1,7 @@
+.photo-strip{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#18383d;padding:3px}
+.photo-strip figure{margin:0;min-height:340px;position:relative;overflow:hidden}
+.photo-strip img{display:block;width:100%;height:340px;object-fit:cover;filter:saturate(.78) contrast(1.05);transition:transform .45s}
+.photo-strip figure:hover img{transform:scale(1.045)}
+.photo-strip figcaption{position:absolute;bottom:0;left:0;right:0;padding:26px 17px 14px;background:linear-gradient(transparent,rgba(0,0,0,.82));color:#fff;font-size:10px}
+.photo-strip figcaption a{color:#fff;font-weight:800}
+@media(max-width:720px){.photo-strip{grid-template-columns:1fr}.photo-strip figure,.photo-strip img{min-height:255px;height:255px}}
